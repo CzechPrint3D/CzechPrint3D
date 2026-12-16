@@ -7,3 +7,4 @@ Some of the tools we build for our own work are useful to others as well, so we 
 | Project | What it does |
 |---|---|
 | [shapr3d-bridge](https://github.com/CzechPrint3D/shapr3d-bridge) | Connects AI agents (Claude, Codex, Cursor and others) to the Shapr3D CAD app on macOS |
+| [claude-plus-plus](https://github.com/CzechPrint3D/claude-plus-plus) | Runs several Claude Desktop accounts at the same time on macOS |
